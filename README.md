@@ -18,15 +18,7 @@ A standalone SourceMod air-strafing plugin for **Left 4 Dead 2**, porting the Au
 
 *Not ported from `shavit-tas`: ground autoprestrafe, edge jump, auto-jump on start, timescale, zones/checkpoints, and replay recorder hooks.*
 
-## Installation
-
-1. Download `autostrafer.smx` from the **Releases** page, or compile `autostrafer.sp` yourself with SourceMod's `spcomp`:
-   ```bash
-   spcomp autostrafer.sp
-   ```
-2. Place `autostrafer.smx` into `left4dead2/addons/sourcemod/plugins/`.
-3. Restart the server or run `sm plugins load autostrafer` in console.
-4. Edit the auto-generated config at `left4dead2/cfg/sourcemod/autostrafer.cfg` as needed.
+Edit the auto-generated config at `left4dead2/cfg/sourcemod/autostrafer.cfg` as needed.
 
 ## Strafe Modes
 
